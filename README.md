@@ -103,8 +103,8 @@ Parameters and thresholds can be tweaked directly inside the scripts.
 ## Run on Google Colab
 
 ### Train Your Own Models
-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BianchiGiacomo/deepLearningVolatility/blob/main/examples/GoogleColab/dlvol_MultiRegimeGridPricer.ipynb) **dlvol_MultiRegimeGridPricer.ipynb** - Multi-regime training
-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BianchiGiacomo/deepLearningVolatility/blob/main/examples/GoogleColab/dlvol_PointwisePricer.ipynb) **dlvol_PointwisePricer.ipynb** - Pointwise training
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BianchiGiacomo/deepLearningVolatility/blob/master/examples/GoogleColab/dlvol_MultiRegimeGridPricer.ipynb) **dlvol_MultiRegimeGridPricer.ipynb** - Multi-regime training
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BianchiGiacomo/deepLearningVolatility/blob/master/examples/GoogleColab/dlvol_PointwisePricer.ipynb) **dlvol_PointwisePricer.ipynb** - Pointwise training
 
 To use these notebooks if the repository is private, you must provide a GitHub Personal Access Token (PAT) with scope=repo (or a fine‑grained token with “Contents: Read”) to install the package inside Colab.
 
